@@ -1,6 +1,8 @@
 import heapq
 
 
+import utils.transport
+import utils.session
 class Puzzle:
     def __init__(self, state, parent=None, move=None):
         self.state = state
